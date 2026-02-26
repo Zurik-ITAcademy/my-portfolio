@@ -1,0 +1,12 @@
+{
+  "name": "simple-portfolio-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Oddiy statik portfolio sayt (HTML, CSS, JS).",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
+
