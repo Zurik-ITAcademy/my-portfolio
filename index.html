@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <div class="logo">Mening<span>Portfoliom</span></div>
+      <nav>
+        <ul>
+          <li><a href="#hero">Bosh sahifa</a></li>
+          <li><a href="#about">Men haqimda</a></li>
+          <li><a href="#projects">Loyihalar</a></li>
+          <li><a href="#contact">Aloqa</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <p class="badge">Frontend / Backend / Full‑Stack</p>
+          <h1>Salom, men <span class="accent">Zuhriddin</span></h1>
+          <p class="subtitle">
+            Assalomu aleykum! Men web dasturchiman, zamonaviy va moslashuvchan saytlar yarataman.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn primary">Loyihalarimni ko‘rish</a>
+            <a href="#contact" class="btn ghost">Menga yozing</a>
+          </div>
+          <div class="hero-meta">
+            <div>
+              <span class="number">3+</span>
+              <span class="label">yil tajriba</span>
+            </div>
+            <div>
+              <span class="number">10+</span>
+              <span class="label">yakunlangan loyiha</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="avatar">
+            <span class="avatar-initial">
+              <a href="https://ibb.co/nNCbRX6s"><img src="https://i.ibb.co/nNCbRX6s/5249240421823616130.jpg" alt="5249240421823616130" border="0"></a>
+            </span>
+          </div>
+          <p class="role">Veb Dasturchi</p>
+          <p class="location">Batken, Qirg'iziston</p>
+          <div class="skills-chips">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>React</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2>Men haqimda</h2>
+        <p class="section-subtitle">
+          Mening maqsadim - bu kasb orqali ko'p pul topish emas, maqsadim buyuk dasturchi va katta dasturchilar bilan katta loihalar bajarishdir!
+        </p>
+        <div class="about-grid">
+          <div>
+            <h3>Qisqacha</h3>
+            <p>
+              Men Front End dasturchisiman, Lending saytlar, mobil ilovalar, web ilovalar yaratganman.
+              Men yaratgan saytlarni GitHub orqali ko'rishingiz mumkin
+            </p>
+          </div>
+          <div>
+            <h3>Ko‘nikmalar</h3>
+            <ul class="skills-list">
+              <li>HTML, CSS (Flexbox, Grid, Responsive dizayn)</li>
+              <li>JavaScript (ES6+), TypeScript</li>
+              <li>React yoki boshqa frontend freymvork</li>
+              <li>Node.js / REST API (agar ishlatsangiz)</li>
+              <li>Git, GitHub, Figma va boshqalar</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <h2>Loyihalar</h2>
+        <p class="section-subtitle">
+          Eng yaxshi ishlaringizni shu yerda ko‘rsating. Har bir loyihaga qisqacha tavsif va havola qo‘shing.
+        </p>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-tag">Frontend</div>
+            <h3>Portfolio Sayt</h3>
+            <p>
+              Zamonaviy dizaynga ega, moslashuvchan portfolio sahifa. HTML, CSS va JavaScript yordamida yozilgan.
+            </p>
+            <div class="project-footer">
+              <span class="stack">HTML · CSS · JS</span>
+              <a href="https://github.com/Zurik-ITAcademy" class="link" target="_blank" rel="noreferrer">Saytga o‘tish</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-tag">Full‑Stack</div>
+            <h3>Blog Platforma</h3>
+            <p>
+              Foydalanuvchilar maqola yozishi, tahrirlashi va o‘chirish imkoniyati bo‘lgan blog tizimi (namuna).
+            </p>
+            <div class="project-footer">
+              <span class="stack">React · Node.js</span>
+              <a href="#" class="link" target="_blank" rel="noreferrer">GitHub</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-tag">Backend</div>
+            <h3>REST API</h3>
+            <p>
+              Autentifikatsiya, CRUD amallar va hujjatlashtirishga ega bo‘lgan backend API (namuna).
+            </p>
+            <div class="project-footer">
+              <span class="stack">Node.js · Express</span>
+              <a href="#" class="link" target="_blank" rel="noreferrer">GitHub</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Aloqa</h2>
+        <p class="section-subtitle">
+          Menga quyidagi forma orqali yoki ijtimoiy tarmoqlar orqali murojaat qilishingiz mumkin.
+        </p>
+        <div class="contact-grid">
+          <form class="contact-form" id="contactForm">
+            <div class="field">
+              <label for="name">Ismingiz</label>
+              <input type="text" id="name" name="name" placeholder="Ismingizni kiriting" required />
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="email@example.com" required />
+            </div>
+            <div class="field">
+              <label for="message">Xabar</label>
+              <textarea id="message" name="message" rows="4" placeholder="Xabaringizni yozing" required></textarea>
+            </div>
+            <button type="submit" class="btn primary full-width">Xabar yuborish</button>
+            <p class="form-message" id="formMessage"></p>
+          </form>
+          <div class="contact-info">
+            <h3>Aloqa ma’lumotlari</h3>
+            <ul>
+              <li><strong>Email:</strong>bostonovzukhriddin@gmail.com</li>
+              <li><strong>Telegram:</strong> @MuteBoy98</li>
+              <li><strong>GitHub:</strong>https://github.com/Zurik-ITAcademy</li>
+            </ul>
+            <p>
+              Yuqorida ko'rsatilgan manzillar orqali bemalol aloqaga chiqishingiz mumkin.
+              Hurmat bilan Zuhriddin.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© <span id="year"></span> Zuhriddin. Barcha huquqlar himoyalangan.</p>
+      <div class="footer-links">
+        <a href="#hero">Yuqoriga qaytish</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
